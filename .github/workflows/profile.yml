@@ -1,4 +1,4 @@
-name: Refresh workshop
+name: Refresh profile
 on:
   schedule:
     - cron: '23 17 * * *'
@@ -7,14 +7,14 @@ on:
     branches: [main]
     paths:
       - 'scripts/update.mjs'
-      - 'assets/welcome.svg'
+      - 'README.md'
       - '.github/workflows/profile.yml'
 
 permissions:
   contents: write
 
 concurrency:
-  group: workshop-assets
+  group: profile-assets
   cancel-in-progress: false
 
 jobs:
