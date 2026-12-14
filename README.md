@@ -1,22 +1,77 @@
-<img src="./assets/header.svg" width="100%" alt="Zhafir Akram Putra Wardana · Nevozen · Full-stack developer" />
+<div align="center">
 
-I'm **Zhafir**. I study Information Systems at **Telkom University** and build web and desktop apps. I like giving people control over where their data lives and when their apps go online.
+<img src="assets/welcome.svg" width="100%" alt="Nevozen · Zhafir Wardana, full-stack developer. Neko welcomes you to the midnight workshop.">
 
-[LinkedIn&nbsp;↗](https://www.linkedin.com/in/zhafirwardana/) &nbsp; · &nbsp; [Akronov&nbsp;↗](https://akronov.com/) &nbsp; · &nbsp; [Repos&nbsp;↗](https://github.com/Nevozen?tab=repositories)
+<a href="#projects"><img src="assets/projects.svg" width="32%" alt="Projects"></a>
+<a href="#workshop"><img src="assets/workshop.svg" width="32%" alt="Workshop"></a>
+<a href="https://www.linkedin.com/in/zhafirwardana/"><img src="assets/linkedin.svg" width="32%" alt="LinkedIn"></a>
 
-## Selected projects
+</div>
 
-<img align="left" src="./assets/stow.svg" width="44" height="44" alt="" />
+<a id="workshop"></a>
 
-**[Stow](https://github.com/Nevozen/Stow)** &nbsp; `Rust` `Tauri` `React` &nbsp; [Windows&nbsp;release&nbsp;↗](https://github.com/Nevozen/Stow/releases/latest)\
-Collect links in batches and start downloads when you're ready.
+<img src="assets/midnight.svg" width="100%" alt="Eight rooms at midnight. Neko writes code, checks a chart, listens to music, naps, repairs a robot, makes coffee, packs an order and waves from the balcony.">
 
-<img align="left" src="./assets/quantcompile.svg" width="44" height="44" alt="" />
+<a id="projects"></a>
 
-**[QuantCompile](https://github.com/Nevozen/QuantCompile)** &nbsp; `Python` `FastAPI` `React` &nbsp; [Offline&nbsp;demo&nbsp;↗](https://github.com/Nevozen/QuantCompile/blob/main/docs/release.md#first-run-without-ai)\
-Backtest trading strategies locally and trace each rule to the original paper.
+### 🛠️ Now building
 
-<img align="left" src="./assets/accstacks.svg" width="44" height="44" alt="" />
+I'm **Zhafir**, an Information Systems student at Telkom University. I build web and desktop apps that run locally. My current projects help you test a trading idea from a paper or clear a backlog of downloads.
 
-**[AccStacks](https://github.com/Nevozen/AccStacks)** &nbsp; `TypeScript` `Next.js` `PostgreSQL`\
-Track game account listings, costs, and profit on each sale.
+<div align="center">
+
+<a href="https://github.com/Nevozen/QuantCompile"><img width="49%" src="https://raw.githubusercontent.com/Nevozen/Nevozen/output/QuantCompile.svg" alt="QuantCompile · Backtest research papers locally"></a>
+<a href="https://github.com/Nevozen/Stow"><img width="49%" src="https://raw.githubusercontent.com/Nevozen/Nevozen/output/Stow.svg" alt="Stow · Batch download manager for Windows"></a>
+
+[Run the offline demo](https://github.com/Nevozen/QuantCompile/blob/main/docs/release.md#first-run-without-ai) &nbsp; · &nbsp; [Get Stow for Windows](https://github.com/Nevozen/Stow/releases/latest)
+
+</div>
+
+### 🛰️ Selected work
+
+<div align="center">
+
+<a href="https://github.com/Nevozen/AccStacks"><img width="49%" src="https://raw.githubusercontent.com/Nevozen/Nevozen/output/AccStacks.svg" alt="AccStacks · Inventory and sales"></a>
+<a href="https://github.com/Nevozen/NetLP"><img width="49%" src="https://raw.githubusercontent.com/Nevozen/Nevozen/output/NetLP.svg" alt="LPStacks · Liquidity pool journal"></a>
+<a href="https://github.com/Nevozen/WatchCommerce"><img width="49%" src="https://raw.githubusercontent.com/Nevozen/Nevozen/output/WatchCommerce.svg" alt="WatchCommerce · E-commerce microservices"></a>
+<a href="https://github.com/Nevozen/simulasi-investasi-app"><img width="49%" src="https://raw.githubusercontent.com/Nevozen/Nevozen/output/simulasi-investasi-app.svg" alt="Investment simulator"></a>
+<a href="https://github.com/Nevozen/menteri-app"><img width="49%" src="https://raw.githubusercontent.com/Nevozen/Nevozen/output/menteri-app.svg" alt="menteri-app · Indonesian cabinet directory"></a>
+<a href="https://github.com/Nevozen/Portofolio"><img width="49%" src="https://raw.githubusercontent.com/Nevozen/Nevozen/output/Portofolio.svg" alt="Personal portfolio"></a>
+
+</div>
+
+### 🧰 Tool rack
+
+<div align="center">
+
+<img width="90%" src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,rust,tauri,python,fastapi,postgres,prisma,docker,git&amp;perline=12" alt="TypeScript, React, Next.js, Tailwind CSS, Rust, Tauri, Python, FastAPI, PostgreSQL, Prisma, Docker, Git">
+
+</div>
+
+### 🌙 Midnight log
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/Nevozen/Nevozen/output/operator.svg" alt="Nevozen's public repositories, stars, contributions, streaks and most used languages">
+
+<img width="100%" src="https://raw.githubusercontent.com/Nevozen/Nevozen/output/snake.svg" alt="A pixel cat follows the contribution calendar">
+
+<sub>Past year · Languages by public code size</sub>
+
+</div>
+
+### 📓 Workshop notes
+
+Save the queue before starting the download.\
+Keep the source beside every backtest rule.\
+Count the fees before calling it a profit.
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<div align="center">
+
+[Akronov](https://akronov.com/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/zhafirwardana/) &nbsp; · &nbsp; [All repositories](https://github.com/Nevozen?tab=repositories)
+
+<sub>★ &nbsp; NEVOZEN &nbsp; / &nbsp; BANDUNG AFTER DARK &nbsp; ★</sub>
+
+</div>
