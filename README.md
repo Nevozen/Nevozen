@@ -2,8 +2,8 @@
 
 <img src="assets/welcome.svg" width="100%" alt="Nevozen · Zhafir Wardana, full-stack developer. Neko welcomes you to the midnight workshop.">
 
-<a href="#projects"><img src="assets/projects.svg" width="32%" alt="Projects"></a>
-<a href="#workshop"><img src="assets/workshop.svg" width="32%" alt="Workshop"></a>
+<a href="#user-content-projects"><img src="assets/projects.svg" width="32%" alt="Projects"></a>
+<a href="#user-content-workshop"><img src="assets/workshop.svg" width="32%" alt="Workshop"></a>
 <a href="https://www.linkedin.com/in/zhafirwardana/"><img src="assets/linkedin.svg" width="32%" alt="LinkedIn"></a>
 
 </div>
