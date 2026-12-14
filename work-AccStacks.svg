@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 198" width="520" height="198" role="img"><title>AccStacks · Track game account listings, sales and profit.</title>
+<style>
+ .edge{stroke:#d5e0eb}.name{fill:#17598a}.copy{fill:#425368}.meta{fill:#566780}
+ @media(max-width:275px){.name{font-size:37px}.copy{font-size:33px}.meta{font-size:28px}.arrow{display:none}}
+ @media(prefers-color-scheme:dark){
+ .edge{stroke:#28394b}.name{fill:#a5d7ff}.copy{fill:#c2cfe0}.meta{fill:#9eb0ca}
+ }
+</style><rect x="5" y="4" width="510" height="189" rx="12" stroke-width="1.5" class="edge" fill="none"/>
+   <g font-family="Arial,Helvetica,sans-serif">
+    <text x="29" y="47" font-size="31" class="name" font-weight="600">AccStacks</text>
+    <path d="M459 49l18-18m-15 0h15v15" class="edge arrow" fill="none" stroke-width="3"/>
+    <g class="copy" font-size="25"><text x="29" y="89">Track game account listings,</text><text x="29" y="125">sales and profit.</text></g>
+    <rect x="30" y="151" width="14" height="14" rx="7" fill="#3178c6"/><text x="55" y="166" font-size="22" class="meta">TypeScript</text>
+<text x="487" y="166" font-size="22" text-anchor="end" class="meta">☆ 1</text>
+   </g>
+</svg>
